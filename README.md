@@ -98,7 +98,7 @@ You see both files with their real icons, sizes and dates, then pick **Yes**, **
 | 🛡️ **Safe paths** | no archive can write outside the folder you picked |
 | 🗂️ **Real icons** | `.yup` files get the zipped-folder icon in Explorer |
 | 🔄 **Self-updating** | a new release shows an **Update** button, and one click installs it |
-| 🪶 **One file** | a single ~9 MB exe: no installer, no runtime, no bloat |
+| 🪶 **One file** | a single ~10 MB exe: no installer, no runtime, no bloat |
 
 ## 🚀 Install in 10 seconds
 
