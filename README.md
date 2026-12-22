@@ -18,7 +18,23 @@
 
 ---
 
+# 🤝 Your friends can open it too
+
+**You use 3301-Yup, your friends still have 7-Zip or WinRAR? No problem. Send them your `.yup` and they unpack it like any other archive, even with a password. Nobody has to install anything new.**
+
+| | 3301-Yup | 7-Zip | WinRAR |
+|---|:---:|:---:|:---:|
+| Unpack a `.yup` | ✅ | ✅ | ✅ |
+| Unpack a `.yup` with a password | ✅ | ✅ | ✅ |
+| All eight levels, Store to Extreme | ✅ | ✅ | ✅ |
+
+New in 0.8.0, tested with 7-Zip 26.02 and WinRAR 7.30. In those programs, open the `.yup` from inside the program: Windows only knows the file ending once 3301-Yup is installed. Archives from older 3301-Yup versions still need 3301-Yup.
+
+---
+
 ## ⚡ Why 3301-Yup?
+
+> 📏 The numbers below were measured with **0.7.2**. Version 0.8.0 packs differently so that 7-Zip and WinRAR can open it, and we are measuring it again. Until then, see the [release notes](https://github.com/aywalh/3301-yup/releases/latest) for what got better and what got worse.
 
 **At the same archive size, 3301-Yup packs and unpacks faster than 7-Zip, WinRAR, Bandizip, NanaZip, PeaZip's codecs, zstd, xz and lz4.** We put every rival setting next to the fastest 3301-Yup level whose archive is at most 0.3 % bigger. Out of 158 comparisons on five test sets, 3301-Yup packs faster in **143** and unpacks faster in **156**. The rival wins 2 packing comparisons, the rest are too close to call.
 
@@ -91,14 +107,15 @@ You see both files with their real icons, sizes and dates, then pick **Yes**, **
 
 | | |
 |---|---|
-| 📦 **Packs** | into `.yup`: zstd and LZMA2 on every CPU core, small files packed together, identical files stored once, media stored as-is |
-| 📂 **Opens** | `.yup` `.zip` `.7z` `.rar` `.tar` `.tar.gz` `.tgz` `.gz`, password zip/7z included |
+| 📦 **Packs** | into `.yup`: LZMA2 and zstd on every CPU core, small files packed together, media stored as-is |
+| 🤝 **Works with others** | 7-Zip and WinRAR unpack `.yup` too, passwords included |
+| 📂 **Opens** | `.yup` `.zip` `.7z` `.rar` `.tar` `.tar.gz` `.tar.xz` `.tar.zst` `.tar.bz2` `.tar.lz4` `.gz` `.xz` `.zst` `.bz2` `.lz4`, password zip/7z included |
 | 🖱️ **Right-click menu** | Extract here · Extract to folder · Add to *name*.yup |
 | 💣 **Zip bomb shield** | refuses archives that would blow up to over 1000× their size, and checks free disk space first |
 | 🛡️ **Safe paths** | no archive can write outside the folder you picked |
 | 🗂️ **Real icons** | `.yup` files get the zipped-folder icon in Explorer |
 | 🔄 **Self-updating** | a new release shows an **Update** button, and one click installs it |
-| 🪶 **One file** | a single ~10 MB exe: no installer, no runtime, no bloat |
+| 🪶 **One file** | a single ~12 MB exe: no installer, no runtime, no bloat |
 
 ## 🚀 Install in 10 seconds
 
