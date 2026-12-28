@@ -59,6 +59,8 @@ About 1.0× means a tie: with thousands of small files, every program mostly wai
 
 **The honest part:** Fastest archives got bigger than in 0.8.0. LZ4 needs a little less CPU time for packing, and zstd and LZ4 need less CPU time for unpacking. The next level, Fast, makes smaller archives.
 
+**New in 0.9.1: faster on hard disks (HDD).** Folders full of small files pack about twice as fast as in 0.9.0, and big Fastest archives unpack 4 to 8 times as fast. On SSDs the speed stays the same.
+
 How does the engine work? That stays our secret. All numbers and all levels are on the [benchmark page](https://bestfastestarchiver.vercel.app).
 
 <details>
@@ -99,11 +101,11 @@ You see both files with their real icons, sizes and dates, then pick **Yes**, **
 | 📦 **Packs** | into `.yup`, with all CPU cores, and doesn't waste time on photos and videos |
 | 🤝 **Works with others** | 7-Zip and WinRAR unpack `.yup` too, passwords included |
 | 📂 **Opens** | `.yup` `.zip` `.7z` `.rar` `.tar` `.tar.gz` `.tar.xz` `.tar.zst` `.tar.bz2` `.tar.lz4` `.gz` `.xz` `.zst` `.bz2` `.lz4`, password zip/7z included |
-| 🖱️ **Right-click menu** | Extract here · Extract to folder · Add to *name*.yup |
+| 🖱️ **Right-click menu** | Extract here · Extract to folder · Extract to… · Add to *name*.yup · Add to archive… · Fastest · Smallest · several archives at once |
 | 💣 **Zip bomb shield** | refuses archives that would blow up to over 1000× their size, and checks free disk space first |
 | 🛡️ **Safe paths** | no archive can write outside the folder you picked |
 | 🗂️ **Real icons** | `.yup` files get the zipped-folder icon in Explorer |
-| 🔄 **Self-updating** | a new release shows an **Update** button, and one click installs it |
+| 🔄 **Self-updating** | a new release shows an **Update now** banner, and one click installs it |
 | 🪶 **One file** | a single exe: no installer, nothing else to set up |
 
 ## 🚀 Install in 10 seconds
@@ -114,7 +116,7 @@ You see both files with their real icons, sizes and dates, then pick **Yes**, **
 
 > **Windows says "unknown publisher"?** 3301-Yup isn't code-signed (yet). Click **More info → Run anyway**.
 
-**Updating:** click **⬆ Update** in the app, or just open a newer `3301-yup-win64.exe`. It replaces the old one, right-click menu included.
+**Updating:** click **⬆ Update now** in the app, or just open a newer `3301-yup-win64.exe`. It replaces the old one, right-click menu included.
 
 ## 🔒 Privacy
 
