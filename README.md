@@ -59,6 +59,8 @@ About 1.0× means a tie: with thousands of small files, every program mostly wai
 
 **The honest part:** Fastest archives got bigger than in 0.8.0. LZ4 needs a little less CPU time for packing, and zstd and LZ4 need less CPU time for unpacking. The next level, Fast, makes smaller archives.
 
+**New in 0.9.2: other formats unpack faster too.** Big archives on an SSD, compared with 0.9.1: ZIP 4 times, tar.gz 2.8 times and RAR 1.9 times as fast. It also fixes a crash with RAR archives split into several parts.
+
 **New in 0.9.1: faster on hard disks (HDD).** Folders full of small files pack about twice as fast as in 0.9.0, and big Fastest archives unpack 4 to 8 times as fast. On SSDs the speed stays the same.
 
 How does the engine work? That stays our secret. All numbers and all levels are on the [benchmark page](https://bestfastestarchiver.vercel.app).
